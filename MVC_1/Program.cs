@@ -8,7 +8,7 @@ namespace MVC_1
             builder.Services.AddControllersWithViews();
             var app = builder.Build();
 
-
+            app.UseStaticFiles();
 
 
 
